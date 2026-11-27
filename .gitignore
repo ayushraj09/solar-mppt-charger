@@ -1,0 +1,21 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Logged data and generated graphs (keep your own copies outside the repo, or remove these lines to commit them)
+*.csv
+graph_*.png
+results_table.txt
+
+# Arduino build output
+build/
+*.hex
+*.elf
+
+# OS / editor
+.DS_Store
+.vscode/
+.idea/
+~$*
